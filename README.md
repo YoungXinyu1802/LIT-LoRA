@@ -13,6 +13,9 @@
 Cornell University
 </div>
 
+<img width="903" height="530" alt="image" src="https://github.com/user-attachments/assets/ece71465-cb97-42bc-aaa3-9e5ec0bf4752" />
+
+
 ## Overview
 
 **LIT (Live Interactive Training)** is an online adaptation method for interactive video object segmentation built on top of [SAM 2](https://github.com/facebookresearch/sam2). Standard SAM 2 correction workflows apply user clicks frame-by-frame without updating the model, so mistakes tend to recur across the rest of the video. LIT instead treats each user correction as a training signal: as clicks come in, LIT fine-tunes lightweight LoRA adapters on the fly, so the model *keeps improving on the current video as it is being corrected*, reducing the number of corrections needed on later frames.
